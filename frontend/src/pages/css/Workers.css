@@ -1,0 +1,184 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.workers{
+  min-height:100vh;
+  padding:80px 8%;
+  background:#f8fafc;
+}
+
+.workers-header{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.workers-header h1{
+  font-size:45px;
+  color:#0f172a;
+  margin-bottom:10px;
+}
+
+.workers-header p{
+  color:#64748b;
+  font-size:18px;
+}
+
+.workers-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(320px,1fr));
+
+  gap:25px;
+}
+
+.worker-card{
+  background:white;
+
+  border-radius:25px;
+
+  padding:30px;
+
+  text-align:center;
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,.08);
+
+  transition:.4s;
+}
+
+.worker-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 20px 40px rgba(0,0,0,.15);
+}
+
+.worker-avatar{
+  width:90px;
+  height:90px;
+
+  margin:auto;
+
+  border-radius:50%;
+
+  background:
+  linear-gradient(
+    135deg,
+    #2563eb,
+    #1e40af
+  );
+
+  color:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:35px;
+  font-weight:bold;
+
+  margin-bottom:20px;
+}
+
+.worker-info h2{
+  margin-bottom:15px;
+  color:#0f172a;
+}
+
+.job-badge{
+  display:inline-block;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  padding:8px 15px;
+
+  border-radius:20px;
+
+  font-size:14px;
+  font-weight:600;
+
+  margin-bottom:15px;
+}
+
+.address{
+  margin-top:15px;
+  color:#475569;
+}
+
+.rating{
+  margin-top:10px;
+  color:#f59e0b;
+  font-weight:bold;
+}
+
+.buttons{
+  display:flex;
+  gap:10px;
+
+  margin-top:25px;
+}
+
+.buttons a{
+  flex:1;
+
+  text-decoration:none;
+
+  padding:12px;
+
+  border-radius:12px;
+
+  color:white;
+
+  font-weight:600;
+
+  transition:.3s;
+}
+
+.whatsapp-btn{
+  background:#22c55e;
+}
+
+.facebook-btn{
+  background:#1877f2;
+}
+
+.buttons a:hover{
+  opacity:.9;
+}
+
+.empty-workers{
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  color:#64748b;
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,.08);
+}
+
+@media(max-width:768px){
+
+  .workers{
+    padding:40px 5%;
+  }
+
+  .workers-header h1{
+    font-size:32px;
+  }
+
+  .buttons{
+    flex-direction:column;
+  }
+
+}
